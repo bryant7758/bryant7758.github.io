@@ -58,6 +58,46 @@
     <img class="qr-code" src="../images/wechat-qr.jpg" alt="WeChat QR code" style="margin-top:18px">
     <p>Scan to add me on WeChat to book a lesson</p>
   </section>
+<section class="book" id="coach-booking">
+<h2>Book a Lesson</h2>
+<form action="https://formsubmit.co/bryant7758@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Ski lesson booking - ilgbus.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://ilgbus.com/en/thanks.html">
+<input type="hidden" name="Total" id="cb-total-field" value="">
+<p><strong>1. Snowboard or Ski</strong></p>
+<label><input type="radio" name="Board" value="Snowboard" checked onchange="cbLevel()"> Snowboard</label>
+<label><input type="radio" name="Board" value="Ski" onchange="cbLevel()"> Ski</label>
+<p><strong>2. People</strong></p>
+<label><input type="radio" name="People" value="1 person" checked onchange="cbPrice()"> 1 person</label>
+<label><input type="radio" name="People" value="2 people" onchange="cbPrice()"> 2 people</label>
+<label><input type="radio" name="People" value="3 people" onchange="cbPrice()"> 3 people</label>
+<p><strong>3. Level</strong></p>
+<div id="cb-levels"></div>
+<p><strong>4. Duration</strong></p>
+<label><input type="radio" name="Duration" value="2 hours" onchange="cbPrice()"> 2 hours</label>
+<label><input type="radio" name="Duration" value="3 hours" checked onchange="cbPrice()"> 3 hours</label>
+<label><input type="radio" name="Duration" value="6 hours" onchange="cbPrice()"> 6 hours</label>
+<p><strong>5. Date</strong></p>
+<input type="date" name="Date" required>
+<p><strong>6. Start time</strong></p>
+<select name="Start time"><option>9:00 AM</option><option>10:00 AM</option><option>1:00 PM</option><option>2:00 PM</option></select>
+<p><strong>7. Name</strong></p>
+<input type="text" name="Name" required>
+<p><strong>8. Phone / WeChat</strong></p>
+<input type="text" name="Contact" required>
+<p id="cb-total" style="font-size:20px;font-weight:700"></p>
+<button type="submit">Submit Booking</button>
+</form>
+<script>
+var cbPrices={'1 person':{'2 hours':260,'3 hours':360,'6 hours':660},'2 people':{'2 hours':320,'3 hours':446,'6 hours':749},'3 people':{'2 hours':390,'3 hours':549,'6 hours':849}};
+var cbLevels={'Snowboard':['Beginner (never snowboarded, start from scratch)','Novice (heel/toe edge, falling leaf, want to link turns)','Intermediate (linking turns, want to carve on edge)','Advanced (carving and progression)'],'Ski':['Beginner (never skied, start from scratch)','Novice (pizza/wedge stops and turns)','Intermediate (wedge christie, want parallel)','Advanced (parallel, want carving, moguls, black diamonds)']};
+function cbVal(n){return document.querySelector('input[name="'+n+'"]:checked').value;}
+function cbLevel(){var b=cbVal('Board');document.getElementById('cb-levels').innerHTML=cbLevels[b].map(function(v,i){return '<label style="display:block;margin:6px 0"><input type="radio" name="Level" value="'+v+'"'+(i===0?' checked':'')+'> '+v+'</label>';}).join('');cbPrice();}
+function cbPrice(){var t=cbPrices[cbVal('People')][cbVal('Duration')];document.getElementById('cb-total').textContent='Total: $'+t;document.getElementById('cb-total-field').value='$'+t;}
+cbLevel();
+</script>
+</section>
 </main>
 
 <footer>NYC Ski Carpool &amp; Mountain House · Shandaken Ski House · ilgbus.com</footer>
