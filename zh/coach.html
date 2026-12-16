@@ -58,6 +58,46 @@
     <img class="qr-code" src="../images/wechat-qr.jpg" alt="微信二维码" style="margin-top:18px">
     <p>微信扫码，加我好友，预约私教课</p>
   </section>
+<section class="book" id="coach-booking">
+<h2>在线约课</h2>
+<form action="https://formsubmit.co/bryant7758@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="滑雪约课 - ilgbus.com">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_next" value="https://ilgbus.com/zh/thanks.html">
+<input type="hidden" name="总价" id="cb-total-field" value="">
+<p><strong>1. 选板</strong></p>
+<label><input type="radio" name="单板双板" value="单板" checked onchange="cbLevel()"> 单板</label>
+<label><input type="radio" name="单板双板" value="双板" onchange="cbLevel()"> 双板</label>
+<p><strong>2. 人数</strong></p>
+<label><input type="radio" name="人数" value="1人" checked onchange="cbPrice()"> 1人</label>
+<label><input type="radio" name="人数" value="2人" onchange="cbPrice()"> 2人</label>
+<label><input type="radio" name="人数" value="3人" onchange="cbPrice()"> 3人</label>
+<p><strong>3. 水平</strong></p>
+<div id="cb-levels"></div>
+<p><strong>4. 时长</strong></p>
+<label><input type="radio" name="时长" value="2小时" onchange="cbPrice()"> 2小时</label>
+<label><input type="radio" name="时长" value="3小时" checked onchange="cbPrice()"> 3小时</label>
+<label><input type="radio" name="时长" value="6小时" onchange="cbPrice()"> 6小时</label>
+<p><strong>5. 日期</strong></p>
+<input type="date" name="日期" required>
+<p><strong>6. 开始时间</strong></p>
+<select name="开始时间"><option>9:00 AM</option><option>10:00 AM</option><option>1:00 PM</option><option>2:00 PM</option></select>
+<p><strong>7. 姓名</strong></p>
+<input type="text" name="姓名" required>
+<p><strong>8. 联系方式（电话/微信）</strong></p>
+<input type="text" name="联系方式" required>
+<p id="cb-total" style="font-size:20px;font-weight:700"></p>
+<button type="submit">提交约课</button>
+</form>
+<script>
+var cbPrices={'1人':{'2小时':260,'3小时':360,'6小时':660},'2人':{'2小时':320,'3小时':446,'6小时':749},'3人':{'2小时':390,'3小时':549,'6小时':849}};
+var cbLevels={'单板':['零基础（从来没滑过，从头开始）','初级（能推坡、落叶飘，想学换刃）','中级（能换刃，想学走刃）','高级（想学刻滑、进阶）'],'双板':['零基础（从来没滑过，从头开始）','初级（会犁式/披萨刹车转弯）','中级（半犁式，想学平行式）','高级（平行式熟练，想学刻滑、蘑菇、黑道）']};
+function cbVal(n){return document.querySelector('input[name="'+n+'"]:checked').value;}
+function cbLevel(){var b=cbVal('单板双板');document.getElementById('cb-levels').innerHTML=cbLevels[b].map(function(v,i){return '<label style="display:block;margin:6px 0"><input type="radio" name="水平" value="'+v+'"'+(i===0?' checked':'')+'> '+v+'</label>';}).join('');cbPrice();}
+function cbPrice(){var t=cbPrices[cbVal('人数')][cbVal('时长')];document.getElementById('cb-total').textContent='总价：$'+t;document.getElementById('cb-total-field').value='$'+t;}
+cbLevel();
+</script>
+</section>
 </main>
 
 <footer>纽约滑雪拼车 · 山边民宿 · Shandaken Ski House · ilgbus.com</footer>
