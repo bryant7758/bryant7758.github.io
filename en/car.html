@@ -6,6 +6,14 @@
 <title>Ski Carpool | NYC Ski Carpool &amp; Mountain House</title>
 <meta name="description" content="NYC ski carpool: Belleayre $90/person, Hunter $110/person, pickup in Manhattan, Jersey City, Flushing, Long Island. Weekday day trips daily; weekends are 2-day trips, Saturday up, Sunday back.">
 <link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GM1G79KJEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GM1G79KJEB');
+</script>
 </head>
 <body>
 <nav class="nav">
@@ -115,6 +123,18 @@
         <label for="c-notes">Trip Details (optional)</label>
         <textarea id="c-notes" name="行程说明" rows="3" placeholder="e.g. how many days, departure time, waiting, multiple pickups"></textarea>
       </div>
+            <div class="form-group">
+        <label for="source-car-1">How did you hear about us?</label>
+        <select id="source-car-1" name="How did you hear about us?" required>
+          <option value="">Please select</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="Xiaohongshu / RedNote">Xiaohongshu / RedNote</option>
+          <option value="Instagram">Instagram</option>
+          <option value="Referral / Friend">Referral / Friend</option>
+          <option value="Other">Other</option>
+        </select>
+      </div>
       <button type="submit" class="btn-submit">Submit for a Quote</button>
     </form>
     <p class="note">We'll get back to you shortly with a charter quote.</p>
@@ -164,6 +184,18 @@
       <div class="form-group">
         <label for="notes">Notes (optional)</label>
         <textarea id="notes" name="备注" rows="3" placeholder="e.g. bringing skis, want a lesson, need lodging"></textarea>
+      </div>
+            <div class="form-group">
+        <label for="source-car-2">How did you hear about us?</label>
+        <select id="source-car-2" name="How did you hear about us?" required>
+          <option value="">Please select</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="Xiaohongshu / RedNote">Xiaohongshu / RedNote</option>
+          <option value="Instagram">Instagram</option>
+          <option value="Referral / Friend">Referral / Friend</option>
+          <option value="Other">Other</option>
+        </select>
       </div>
       <button type="submit" class="btn-submit">Submit Booking</button>
     </form>

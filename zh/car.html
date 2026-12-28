@@ -6,6 +6,14 @@
 <title>滑雪拼车 | 纽约滑雪拼车 · 山边民宿</title>
 <meta name="description" content="纽约滑雪拼车：Belleayre $90/人，Hunter $110/人，曼哈顿、Jersey City、法拉盛、长岛上门接，平日单日天天发，周末两天周六去周日回。">
 <link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GM1G79KJEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GM1G79KJEB');
+</script>
 </head>
 <body>
 <nav class="nav">
@@ -115,6 +123,18 @@
         <label for="c-notes">行程说明（可选）</label>
         <textarea id="c-notes" name="行程说明" rows="3" placeholder="比如：用几天、几点出发、要不要等、多个接送点"></textarea>
       </div>
+            <div class="form-group">
+        <label for="source-car-1">来源</label>
+        <select id="source-car-1" name="来源" required>
+          <option value="">请选择</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="小红书">小红书</option>
+          <option value="Instagram">Instagram</option>
+          <option value="朋友推荐">朋友推荐</option>
+          <option value="其他">其他</option>
+        </select>
+      </div>
       <button type="submit" class="btn-submit">提交，获取报价</button>
     </form>
     <p class="note">提交后我们会尽快跟你联系，给你包车报价。</p>
@@ -164,6 +184,18 @@
       <div class="form-group">
         <label for="notes">备注（可选）</label>
         <textarea id="notes" name="备注" rows="3" placeholder="比如：带雪具、想约滑雪课、住宿需求"></textarea>
+      </div>
+            <div class="form-group">
+        <label for="source-car-2">来源</label>
+        <select id="source-car-2" name="来源" required>
+          <option value="">请选择</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="小红书">小红书</option>
+          <option value="Instagram">Instagram</option>
+          <option value="朋友推荐">朋友推荐</option>
+          <option value="其他">其他</option>
+        </select>
       </div>
       <button type="submit" class="btn-submit">提交预订</button>
     </form>

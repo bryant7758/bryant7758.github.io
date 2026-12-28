@@ -6,6 +6,14 @@
 <title>Mountain House | NYC Ski Carpool &amp; Mountain House</title>
 <meta name="description" content="Mountain house between Belleayre and Hunter: Suite, Large Room, Small Room, whole house. Rates include 3 guests, +$30/night per extra guest, 2-night minimum on weekends.">
 <link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GM1G79KJEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GM1G79KJEB');
+</script>
 </head>
 <body>
 <nav class="nav">
@@ -147,6 +155,18 @@
       <div class="form-group">
         <label for="h-notes">Notes (optional)</label>
         <textarea id="h-notes" name="备注" rows="3" placeholder="e.g. need a carpool, want a lesson, arrival time"></textarea>
+      </div>
+            <div class="form-group">
+        <label for="source-house-1">How did you hear about us?</label>
+        <select id="source-house-1" name="How did you hear about us?" required>
+          <option value="">Please select</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="Xiaohongshu / RedNote">Xiaohongshu / RedNote</option>
+          <option value="Instagram">Instagram</option>
+          <option value="Referral / Friend">Referral / Friend</option>
+          <option value="Other">Other</option>
+        </select>
       </div>
       <button type="submit" class="btn-submit">Submit Booking</button>
     </form>

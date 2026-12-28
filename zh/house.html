@@ -6,6 +6,14 @@
 <title>山边民宿 | 纽约滑雪拼车 · 山边民宿</title>
 <meta name="description" content="山边民宿在 Belleayre 与 Hunter 中间：套间、大房、小房、整房，房价含3人，每多1人+$30/晚，周末两晚起。">
 <link rel="stylesheet" href="../style.css">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-GM1G79KJEB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-GM1G79KJEB');
+</script>
 </head>
 <body>
 <nav class="nav">
@@ -147,6 +155,18 @@
       <div class="form-group">
         <label for="h-notes">备注（可选）</label>
         <textarea id="h-notes" name="备注" rows="3" placeholder="比如：要不要拼车、约滑雪课、几点到"></textarea>
+      </div>
+            <div class="form-group">
+        <label for="source-house-1">来源</label>
+        <select id="source-house-1" name="来源" required>
+          <option value="">请选择</option>
+          <option value="Google">Google</option>
+          <option value="Facebook">Facebook</option>
+          <option value="小红书">小红书</option>
+          <option value="Instagram">Instagram</option>
+          <option value="朋友推荐">朋友推荐</option>
+          <option value="其他">其他</option>
+        </select>
       </div>
       <button type="submit" class="btn-submit">提交预订</button>
     </form>
